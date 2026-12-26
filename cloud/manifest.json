@@ -366,6 +366,12 @@
       "path": "cloud/data/2026-12-24.json.gz",
       "sha256": "2b34a3afcde387d8075811eb7809bee33e0f8607f69060e8b070d4d0b849186a",
       "entries": 0
+    },
+    {
+      "day": "2026-12-25",
+      "path": "cloud/data/2026-12-25.json.gz",
+      "sha256": "c68c9e237eb6bbac0567d7924decf60bea4cf36879b0d712252872ff6317b8f9",
+      "entries": 0
     }
   ]
 }
